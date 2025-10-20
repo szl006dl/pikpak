@@ -1,5 +1,5 @@
 {
-  "name": "pikpak",
+  "name": "crypto",
   "version": "1.23.0",
   "scripts": {
     "dev": "vite",
